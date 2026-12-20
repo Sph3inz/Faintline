@@ -1,0 +1,9 @@
+{
+  "file": "ckpt_s1_best.pt",
+  "stage": "Stage 1 temporal H-Net refiner (best weights, step 9500 of 16k)",
+  "size_bytes": 13817665,
+  "sha256": "368c7353bf16a932db480b217148f71359668e81dce00d7dfaf744b53b3cf5cd",
+  "source": "Kaggle GPU session (copied from the RTX PRO 6000 kernel output, see docs/FINDINGS.md)",
+  "not_included": "Stage 3 H-JEPA vetter weights (never saved by train_ch_tess_v4.py)",
+  "sha256_prefix_in_report": "368c7353bf16"
+}
