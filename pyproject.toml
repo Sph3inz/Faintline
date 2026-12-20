@@ -12,7 +12,7 @@ dependencies = ["numpy>=1.26", "safetensors>=0.4", "scipy>=1.11", "torch>=2.4"]
 
 [project.optional-dependencies]
 gpu = ["astropy>=6.0", "pillow>=10.0"]  # sky coordinates and pictures, needed by the search scripts
-dev = ["pytest>=8.0", "ruff>=0.6"]
+dev = ["pytest>=8.0", "ruff==0.17.8"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

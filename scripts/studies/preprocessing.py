@@ -34,7 +34,7 @@ print(
     np.percentile(pool[:, 0], [0, 50, 100]).round(3),
     "vy",
     np.percentile(pool[:, 1], [0, 50, 100]).round(3),
-    f"{time.time()-t0:.0f}s",
+    f"{time.time() - t0:.0f}s",
     flush=True,
 )
 x0, y0, mag, tr = draw_objects(rng, 800, pool)
@@ -93,7 +93,7 @@ for name, cfg in cfgs.items():
     print(
         f"{name:18s}",
         {k: (round(v, 4) if v is not None else None) for k, v in res[name].items()},
-        f"{time.time()-t0:.0f}s",
+        f"{time.time() - t0:.0f}s",
         flush=True,
     )
     del num, den
