@@ -1,0 +1,21 @@
+# large inputs and outputs
+/data/
+/work/
+/web/public/data/
+/web/dist/
+*.npy
+*.fits
+*.fits.gz
+
+# retired code, kept on disk only
+/archive/
+
+# tools
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+*.tsbuildinfo

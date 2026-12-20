@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faintline"
+version = "0.2.0"
+description = "Find distant Solar System objects too faint to see in any single TESS image"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "safetensors>=0.4", "scipy>=1.11", "torch>=2.4"]
+
+[project.optional-dependencies]
+gpu = ["astropy>=6.0", "pillow>=10.0"]  # sky coordinates and pictures, needed by the search scripts
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+exclude = ["archive", "web"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E741"]  # short names such as l follow the array notation
