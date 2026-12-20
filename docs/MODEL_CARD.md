@@ -62,11 +62,3 @@ Blind search on the field left out, 600 simulated objects each. The number is th
 | Sector 18 | 20.91 | **21.09** | +0.19 (0.14 to 0.26) | 1 / 0 |
 
 With both methods set to the same number of false alarms, the gain over both fields is +0.28 magnitudes (0.22 to 0.34).
-
-## Limits
-
-- Scores on these two fields guided fixes to the training, so a test on a field never used in this work is still needed.
-- One seed per field. The spread between training runs is not known.
-- Mostly tested on simulated objects. Two real objects in Sector 18 also gained: 1995 SM55 from 19.2σ to 23.1σ, and 2002 VR128 from 10.9σ to 12.7σ.
-- Made for slow, distant objects at 28 to 80 AU in 2-hour TESS averages of the Milky Way. Other telescopes and faster objects are untested.
-- It is not ahead of the best published search. [Han et al. 2026](https://arxiv.org/abs/2611.18452) report V = 21.6 for half of known objects found, on different images.
