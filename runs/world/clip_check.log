@@ -1,0 +1,11 @@
+tess-s018-c1-4 checkpoint step 1250 frame noise scale (should be about 1): pca 1.08 world 1.2
+world           vs pca         all +0.010 [-0.002, +0.024] bright -0.005 [-0.012, +0.014] faint +0.043 [+0.012, +0.057]
+world_rescaled  vs pca         all +0.032 [+0.023, +0.044] bright +0.028 [+0.018, +0.043] faint +0.036 [+0.021, +0.059]
+world_noclip    vs pca_noclip  all +0.029 [+0.014, +0.041] bright +0.019 [+0.007, +0.037] faint +0.038 [+0.016, +0.061]
+pca_noclip      vs pca         all +0.003 [+0.001, +0.006] bright +0.013 [+0.009, +0.021] faint +0.000 [+0.000, +0.000]
+tess-s013-c1-4 checkpoint step 1250 frame noise scale (should be about 1): pca 1.26 world 1.12
+world           vs pca         all +0.084 [+0.070, +0.100] bright +0.102 [+0.082, +0.116] faint +0.063 [+0.024, +0.090]
+world_rescaled  vs pca         all +0.087 [+0.075, +0.102] bright +0.105 [+0.085, +0.118] faint +0.064 [+0.025, +0.088]
+world_noclip    vs pca_noclip  all +0.083 [+0.062, +0.098] bright +0.095 [+0.077, +0.112] faint +0.058 [+0.020, +0.090]
+pca_noclip      vs pca         all +0.001 [-0.000, +0.003] bright +0.004 [+0.001, +0.008] faint -0.001 [-0.004, +0.001]
+DONE

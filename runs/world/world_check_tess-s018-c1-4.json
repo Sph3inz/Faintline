@@ -1,0 +1,1 @@
+{"slug": "tess-s018-c1-4", "T": 197, "median_level": 163.87786865234375, "median_mad": 0.25, "median_photon": 0.1686742901802063, "mad_over_photon_pct": [1.47, 1.55, 2.36], "r2_unseen_pixels": {"scene": [0.1117, 0.1495, 0.3648], "pca10": [0.4061, 0.5027, 0.6484], "pca10_then_scene": [0.0056, 0.0104, 0.0179]}}
