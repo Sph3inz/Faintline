@@ -4,6 +4,16 @@
 
 Faintline adds up about 200 images along every path a distant object could have taken. A small learned model first predicts the telescope's noise, pixel by pixel, so the faint signal stands out sooner.
 
+## Project deliverables
+
+| Deliverable | Where |
+|---|---|
+| **Presentation** (problem, review of 5 papers, method, contribution, results) | [**presentation/Faintline.pptx**](presentation/Faintline.pptx) |
+| Source code | [src/faintline](src/faintline), [scripts](scripts), [tests](tests), [web](web) |
+| Training pipeline | [scripts/train_world_model.py](scripts/train_world_model.py), commands in [Train and evaluate](#train-and-evaluate) |
+| Evaluation pipeline | [scripts/evaluate_counterfactual.py](scripts/evaluate_counterfactual.py) and [scripts/report_counterfactual.py](scripts/report_counterfactual.py) |
+| Results and protocol | [docs/BENCHMARKS.md](docs/BENCHMARKS.md), stored runs in [runs/v2](runs/v2) |
+
 **Weights:** [huggingface.co/Sph3inxz/faintline](https://huggingface.co/Sph3inxz/faintline) · **Method:** [docs/METHOD.md](docs/METHOD.md) · **Benchmarks:** [docs/BENCHMARKS.md](docs/BENCHMARKS.md)
 
 ![The Solar System with every detection placed in it, inside the beams TESS looked along](docs/images/space.jpg)
@@ -86,6 +96,29 @@ python scripts/identify_detections.py world tess-s018-c1-4
 ```
 
 The same weights, without training state, are on [Hugging Face](https://huggingface.co/Sph3inxz/faintline) and work in place of the `.pt` file. Training, comparisons and the data format: [docs/REPRODUCE.md](docs/REPRODUCE.md).
+
+## Train and evaluate
+
+```bash
+pip install -e ".[gpu,dev,report]"
+export TESS_DATA_ROOT=data TESS_WORK_ROOT=work        # PowerShell: $env:TESS_DATA_ROOT="data"
+
+# 1. data: one cube per CCD (sector camera ccd)
+python scripts/build_cubes.py 18 1 4 --catalogues      # repeat for 7 1 4, 13 1 4, 19 1 3, 19 1 4 and the test fields
+
+# 2. train the world model, leaving one field out
+python scripts/train_world_model.py tess-s013-c1-4 --tag mine --steps 1000 --horizon 4000
+
+# 3. evaluate on fields it never saw, against the other methods
+python scripts/evaluate_counterfactual.py tess-s006-c1-4 tess-s012-c1-4 tess-s020-c1-4 --objects 1000 \
+    --released tess-s013-c1-4=runs/world/world_k1_tess-s013-c1-4.pt
+
+# 4. tables and figures from the stored results (no GPU or TESS data needed)
+python scripts/report_counterfactual.py runs/v2 tess-s006-c1-4 tess-s012-c1-4 tess-s020-c1-4 --out runs/v2/report_sealed.json
+python scripts/make_report_figures.py runs/v2 --out docs/figures
+```
+
+Full commands, including the other trained methods: [docs/REPRODUCE.md](docs/REPRODUCE.md).
 
 ## What is where
 
