@@ -7,7 +7,7 @@ export const count = (n: number) => n.toLocaleString("en");
 export const EXAMPLES = [
   "Faint objects that PCA missed",
   "Real known objects",
-  "Beyond 60 AU in the crowded sky",
+  "Simulated objects beyond 60 AU",
   "The weakest signals it still found",
 ];
 /** Signal strength at the object after `step` time slices. */
@@ -17,5 +17,5 @@ export const strength = (s: Float32Array, step: number) => {
     n = SIDE * SIDE;
   return s[a * n + MIDDLE]! * (1 - f) + s[(a + 1) * n + MIDDLE]! * f;
 };
-/** Colour class of a detection: real, found by both, or only by our model. */
-export const dot = (f: Found) => (f.kind === "real" ? "real" : f.pca ? "both" : "only");
+/** Colour class of an object: real, missed by the neural search, found by both, or only by the neural search. */
+export const dot = (f: Found) => (f.kind === "real" ? "real" : f.found === false ? "missed" : f.pca ? "both" : "only");

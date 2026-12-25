@@ -147,8 +147,8 @@ export class Space {
     d.found.forEach((f, i) => {
       const v = at(f.pos);
       p.set([v.x, v.y, v.z], i * 3);
-      hue[i] = f.kind === "real" ? 2 : f.pca ? 1 : 0;
-      size[i] = f.kind === "real" ? 9 : 2.6 + Math.min(Math.log2(f.z / 6), 3) * 1.1;
+      hue[i] = f.kind === "real" ? 2 : f.found === false ? 3 : f.pca ? 1 : 0;
+      size[i] = f.kind === "real" ? 9 : 2.6 + Math.min(Math.max(Math.log2(f.z / 6), 0), 3) * 1.1;
       if (f.kind === "real") this.label(title(f), "real", v);
     });
     const g = new THREE.BufferGeometry();
@@ -159,7 +159,8 @@ export class Space {
       ["on", new Float32Array(n).fill(0), 1],
     ] as const)
       g.setAttribute(k, new THREE.BufferAttribute(a, w));
-    g.setIndex([...d.found.keys()].sort((a, b) => [1, 0, 2][hue[a]!]! - [1, 0, 2][hue[b]!]!)); // blue underneath, then gold, then green
+    const layer = [2, 1, 3, 0]; // grey underneath, then blue, gold, green
+    g.setIndex([...d.found.keys()].sort((a, b) => layer[hue[a]!]! - layer[hue[b]!]!));
     this.cloud = new THREE.Points(
       g,
       new THREE.ShaderMaterial({

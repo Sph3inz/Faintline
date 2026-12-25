@@ -1,0 +1,255 @@
+{
+ "slugs": [
+  "tess-s006-c1-4",
+  "tess-s012-c1-4",
+  "tess-s020-c1-4"
+ ],
+ "objects": 3000,
+ "arms": {
+  "pca": {
+   "score_at_equal_false_alarms": 5.69,
+   "V50": 20.905,
+   "V50_at_z6p5": 20.745,
+   "V50_known_track_5sigma": 21.165,
+   "gain_vs_pca": 0.0,
+   "gain_ci95": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_at_z6p5": 2,
+   "recall": 0.528,
+   "strength_ratio": 1.0,
+   "real_objects": 23,
+   "real_snr_ratio": 1.0,
+   "real_above_6p5": 13,
+   "real_recovered_blind": 8,
+   "real_recovered_names": [
+    "tess-s006-c1-4:(55638) 2002 VE95",
+    "tess-s006-c1-4:(612688) 2003 UT292",
+    "tess-s012-c1-4:(47932) 2000 GN171",
+    "tess-s012-c1-4:(523706) 2014 HF200",
+    "tess-s020-c1-4:(523655) 2011 VJ24",
+    "tess-s020-c1-4:(523760) 2014 WQ509",
+    "tess-s020-c1-4:(523765) 2014 WD510",
+    "tess-s020-c1-4:(523965) 1998 XY95"
+   ]
+  },
+  "whiten-only": {
+   "score_at_equal_false_alarms": 5.55,
+   "V50": 20.695,
+   "V50_at_z6p5": 20.515,
+   "V50_known_track_5sigma": 20.905,
+   "gain_vs_pca": -0.21,
+   "gain_ci95": [
+    -0.24,
+    -0.17
+   ],
+   "false_alarms_at_z6p5": 0,
+   "recall": 0.482,
+   "strength_ratio": 0.813,
+   "real_objects": 23,
+   "real_snr_ratio": 0.828,
+   "real_above_6p5": 10,
+   "real_recovered_blind": 7,
+   "real_recovered_names": [
+    "tess-s006-c1-4:(55638) 2002 VE95",
+    "tess-s006-c1-4:(612688) 2003 UT292",
+    "tess-s012-c1-4:(47932) 2000 GN171",
+    "tess-s012-c1-4:(523706) 2014 HF200",
+    "tess-s020-c1-4:(523655) 2011 VJ24",
+    "tess-s020-c1-4:(523765) 2014 WD510",
+    "tess-s020-c1-4:(523965) 1998 XY95"
+   ]
+  },
+  "released-world": {
+   "score_at_equal_false_alarms": 5.77,
+   "V50": 21.165,
+   "V50_at_z6p5": 21.009999999999998,
+   "V50_known_track_5sigma": 21.43,
+   "gain_vs_pca": 0.26,
+   "gain_ci95": [
+    0.225,
+    0.295
+   ],
+   "false_alarms_at_z6p5": 1,
+   "recall": 0.586,
+   "strength_ratio": 1.26,
+   "real_objects": 23,
+   "real_snr_ratio": 1.137,
+   "real_above_6p5": 13,
+   "real_recovered_blind": 10,
+   "real_recovered_names": [
+    "tess-s006-c1-4:(55638) 2002 VE95",
+    "tess-s006-c1-4:(612688) 2003 UT292",
+    "tess-s012-c1-4:(471155) 2010 GF65",
+    "tess-s012-c1-4:(47932) 2000 GN171",
+    "tess-s012-c1-4:(523706) 2014 HF200",
+    "tess-s012-c1-4:2013 JW63",
+    "tess-s020-c1-4:(523655) 2011 VJ24",
+    "tess-s020-c1-4:(523760) 2014 WQ509",
+    "tess-s020-c1-4:(523765) 2014 WD510",
+    "tess-s020-c1-4:(523965) 1998 XY95"
+   ]
+  },
+  "world-refined": {
+   "score_at_equal_false_alarms": 5.91,
+   "V50": 21.11,
+   "V50_at_z6p5": 20.995,
+   "V50_known_track_5sigma": 21.4,
+   "gain_vs_pca": 0.205,
+   "gain_ci95": [
+    0.17,
+    0.245
+   ],
+   "false_alarms_at_z6p5": 2,
+   "recall": 0.572,
+   "strength_ratio": 1.26,
+   "real_objects": 23,
+   "real_snr_ratio": 1.063,
+   "real_above_6p5": 14,
+   "real_recovered_blind": 8,
+   "real_recovered_names": [
+    "tess-s006-c1-4:(55638) 2002 VE95",
+    "tess-s006-c1-4:(612688) 2003 UT292",
+    "tess-s012-c1-4:(47932) 2000 GN171",
+    "tess-s012-c1-4:(523706) 2014 HF200",
+    "tess-s020-c1-4:(523655) 2011 VJ24",
+    "tess-s020-c1-4:(523760) 2014 WQ509",
+    "tess-s020-c1-4:(523765) 2014 WD510",
+    "tess-s020-c1-4:(523965) 1998 XY95"
+   ]
+  },
+  "cpm": {
+   "score_at_equal_false_alarms": 5.77,
+   "V50": 20.905,
+   "V50_at_z6p5": 20.77,
+   "V50_known_track_5sigma": 21.17,
+   "gain_vs_pca": 0.0,
+   "gain_ci95": [
+    -0.035,
+    0.035
+   ],
+   "false_alarms_at_z6p5": 1,
+   "recall": 0.528,
+   "strength_ratio": 0.984,
+   "real_objects": 23,
+   "real_snr_ratio": 0.914,
+   "real_above_6p5": 11,
+   "real_recovered_blind": 7,
+   "real_recovered_names": [
+    "tess-s006-c1-4:(55638) 2002 VE95",
+    "tess-s006-c1-4:(612688) 2003 UT292",
+    "tess-s012-c1-4:(47932) 2000 GN171",
+    "tess-s012-c1-4:(523706) 2014 HF200",
+    "tess-s020-c1-4:(523655) 2011 VJ24",
+    "tess-s020-c1-4:(523765) 2014 WD510",
+    "tess-s020-c1-4:(523965) 1998 XY95"
+   ]
+  },
+  "cpm+ring": {
+   "score_at_equal_false_alarms": 5.75,
+   "V50": 20.88,
+   "V50_at_z6p5": 20.75,
+   "V50_known_track_5sigma": 21.14,
+   "gain_vs_pca": -0.025,
+   "gain_ci95": [
+    -0.06,
+    0.01
+   ],
+   "false_alarms_at_z6p5": 0,
+   "recall": 0.522,
+   "strength_ratio": 0.978,
+   "real_objects": 23,
+   "real_snr_ratio": 0.952,
+   "real_above_6p5": 11,
+   "real_recovered_blind": 8,
+   "real_recovered_names": [
+    "tess-s006-c1-4:(55638) 2002 VE95",
+    "tess-s006-c1-4:(612688) 2003 UT292",
+    "tess-s012-c1-4:(47932) 2000 GN171",
+    "tess-s012-c1-4:(523706) 2014 HF200",
+    "tess-s020-c1-4:(523655) 2011 VJ24",
+    "tess-s020-c1-4:(523742) 2014 TZ85",
+    "tess-s020-c1-4:(523765) 2014 WD510",
+    "tess-s020-c1-4:(523965) 1998 XY95"
+   ]
+  },
+  "world-seed0": {
+   "score_at_equal_false_alarms": 5.9,
+   "V50": 20.93,
+   "V50_at_z6p5": 20.83,
+   "V50_known_track_5sigma": 21.235,
+   "gain_vs_pca": 0.025,
+   "gain_ci95": [
+    -0.005,
+    0.06
+   ],
+   "false_alarms_at_z6p5": 6,
+   "recall": 0.533,
+   "strength_ratio": 1.066,
+   "real_objects": 23,
+   "real_snr_ratio": 0.979,
+   "real_above_6p5": 11,
+   "real_recovered_blind": 8,
+   "real_recovered_names": [
+    "tess-s006-c1-4:(55638) 2002 VE95",
+    "tess-s006-c1-4:(612688) 2003 UT292",
+    "tess-s006-c1-4:2014 WW509",
+    "tess-s012-c1-4:(47932) 2000 GN171",
+    "tess-s012-c1-4:(523706) 2014 HF200",
+    "tess-s020-c1-4:(523655) 2011 VJ24",
+    "tess-s020-c1-4:(523765) 2014 WD510",
+    "tess-s020-c1-4:(523965) 1998 XY95"
+   ]
+  },
+  "kbmod-style": {
+   "score_at_equal_false_alarms": 29.456,
+   "V50": 19.045,
+   "V50_at_z6p5": 19.505,
+   "V50_known_track_5sigma": 19.755,
+   "gain_vs_pca": -1.86,
+   "gain_ci95": [
+    -2.134,
+    -1.691
+   ],
+   "false_alarms_at_z6p5": 43,
+   "recall": 0.113,
+   "strength_ratio": 0.243,
+   "real_objects": 23,
+   "real_snr_ratio": 0.245,
+   "real_above_6p5": 2,
+   "real_recovered_blind": 0,
+   "real_recovered_names": []
+  }
+ },
+ "paired_ci95": {
+  "world-seed0 minus cpm": [
+   0.0,
+   0.05
+  ],
+  "world-seed0 minus cpm+ring": [
+   0.025,
+   0.075
+  ],
+  "released-world minus pca": [
+   0.225,
+   0.295
+  ],
+  "cpm minus pca": [
+   -0.035,
+   0.035
+  ],
+  "world-refined minus released-world": [
+   -0.07,
+   -0.03
+  ],
+  "world-refined minus pca": [
+   0.17,
+   0.245
+  ],
+  "world-refined minus world-seed0": [
+   0.15,
+   0.22
+  ]
+ }
+}

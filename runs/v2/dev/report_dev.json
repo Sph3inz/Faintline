@@ -1,0 +1,326 @@
+{
+ "slugs": [
+  "tess-s013-c1-4",
+  "tess-s005-c1-3"
+ ],
+ "objects": 1200,
+ "arms": {
+  "pca": {
+   "score_at_equal_false_alarms": 5.64,
+   "V50": 20.65,
+   "V50_at_z6p5": 20.485,
+   "V50_known_track_5sigma": 20.91,
+   "gain_vs_pca": 0.0,
+   "gain_ci95": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_at_z6p5": 0,
+   "recall": 0.488,
+   "strength_ratio": 1.0,
+   "real_objects": 11,
+   "real_snr_ratio": 1.0,
+   "real_above_6p5": 5,
+   "real_recovered_blind": 4,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224"
+   ]
+  },
+  "whiten-only": {
+   "score_at_equal_false_alarms": 5.64,
+   "V50": 20.425,
+   "V50_at_z6p5": 20.295,
+   "V50_known_track_5sigma": 20.64,
+   "gain_vs_pca": -0.225,
+   "gain_ci95": [
+    -0.295,
+    -0.125
+   ],
+   "false_alarms_at_z6p5": 1,
+   "recall": 0.436,
+   "strength_ratio": 0.833,
+   "real_objects": 11,
+   "real_snr_ratio": 0.847,
+   "real_above_6p5": 7,
+   "real_recovered_blind": 5,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224",
+    "tess-s005-c1-3:(534161) 2014 RQ63"
+   ]
+  },
+  "released-world": {
+   "score_at_equal_false_alarms": 5.78,
+   "V50": 20.98,
+   "V50_at_z6p5": 20.805,
+   "V50_known_track_5sigma": 21.185000000000002,
+   "gain_vs_pca": 0.33,
+   "gain_ci95": [
+    0.245,
+    0.415
+   ],
+   "false_alarms_at_z6p5": 0,
+   "recall": 0.552,
+   "strength_ratio": 1.246,
+   "real_objects": 11,
+   "real_snr_ratio": 1.085,
+   "real_above_6p5": 7,
+   "real_recovered_blind": 5,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224",
+    "tess-s005-c1-3:(612883) 2004 TF282"
+   ]
+  },
+  "cpm": {
+   "score_at_equal_false_alarms": 5.66,
+   "V50": 20.75,
+   "V50_at_z6p5": 20.565,
+   "V50_known_track_5sigma": 20.98,
+   "gain_vs_pca": 0.1,
+   "gain_ci95": [
+    0.055,
+    0.175
+   ],
+   "false_alarms_at_z6p5": 0,
+   "recall": 0.508,
+   "strength_ratio": 1.049,
+   "real_objects": 11,
+   "real_snr_ratio": 1.154,
+   "real_above_6p5": 8,
+   "real_recovered_blind": 6,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224",
+    "tess-s005-c1-3:(534161) 2014 RQ63",
+    "tess-s005-c1-3:(535025) 2014 WT509"
+   ]
+  },
+  "cpm+ring": {
+   "score_at_equal_false_alarms": 5.7,
+   "V50": 20.73,
+   "V50_at_z6p5": 20.565,
+   "V50_known_track_5sigma": 20.965,
+   "gain_vs_pca": 0.08,
+   "gain_ci95": [
+    0.025,
+    0.15
+   ],
+   "false_alarms_at_z6p5": 0,
+   "recall": 0.506,
+   "strength_ratio": 1.038,
+   "real_objects": 11,
+   "real_snr_ratio": 1.025,
+   "real_above_6p5": 6,
+   "real_recovered_blind": 5,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224",
+    "tess-s005-c1-3:(534161) 2014 RQ63"
+   ]
+  },
+  "world-seed0": {
+   "score_at_equal_false_alarms": 6.49,
+   "V50": 20.655,
+   "V50_at_z6p5": 20.655,
+   "V50_known_track_5sigma": 21.04,
+   "gain_vs_pca": 0.005,
+   "gain_ci95": [
+    -0.07,
+    0.115
+   ],
+   "false_alarms_at_z6p5": 20,
+   "recall": 0.474,
+   "strength_ratio": 1.096,
+   "real_objects": 11,
+   "real_snr_ratio": 1.029,
+   "real_above_6p5": 6,
+   "real_recovered_blind": 4,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224"
+   ]
+  },
+  "fuse-neural": {
+   "score_at_equal_false_alarms": 6.29,
+   "V50": 20.925,
+   "V50_at_z6p5": 20.905,
+   "V50_known_track_5sigma": 21.255,
+   "gain_vs_pca": 0.275,
+   "gain_ci95": [
+    0.195,
+    0.355
+   ],
+   "false_alarms_at_z6p5": 18,
+   "recall": 0.536,
+   "strength_ratio": 1.302,
+   "real_objects": 11,
+   "real_snr_ratio": 1.197,
+   "real_above_6p5": 8,
+   "real_recovered_blind": 6,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224",
+    "tess-s005-c1-3:(534161) 2014 RQ63",
+    "tess-s005-c1-3:(612883) 2004 TF282"
+   ]
+  },
+  "fuse-new-pca": {
+   "score_at_equal_false_alarms": 6.25,
+   "V50": 20.76,
+   "V50_at_z6p5": 20.73,
+   "V50_known_track_5sigma": 21.085,
+   "gain_vs_pca": 0.11,
+   "gain_ci95": [
+    0.045,
+    0.205
+   ],
+   "false_alarms_at_z6p5": 15,
+   "recall": 0.505,
+   "strength_ratio": 1.162,
+   "real_objects": 11,
+   "real_snr_ratio": 1.135,
+   "real_above_6p5": 7,
+   "real_recovered_blind": 4,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224"
+   ]
+  },
+  "fuse-old-pca": {
+   "score_at_equal_false_alarms": 5.67,
+   "V50": 20.915,
+   "V50_at_z6p5": 20.735,
+   "V50_known_track_5sigma": 21.134999999999998,
+   "gain_vs_pca": 0.265,
+   "gain_ci95": [
+    0.2,
+    0.34
+   ],
+   "false_alarms_at_z6p5": 0,
+   "recall": 0.54,
+   "strength_ratio": 1.194,
+   "real_objects": 11,
+   "real_snr_ratio": 1.181,
+   "real_above_6p5": 9,
+   "real_recovered_blind": 6,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224",
+    "tess-s005-c1-3:(534161) 2014 RQ63",
+    "tess-s005-c1-3:(612883) 2004 TF282"
+   ]
+  },
+  "fuse-all": {
+   "score_at_equal_false_alarms": 6.04,
+   "V50": 20.935,
+   "V50_at_z6p5": 20.815,
+   "V50_known_track_5sigma": 21.21,
+   "gain_vs_pca": 0.285,
+   "gain_ci95": [
+    0.215,
+    0.375
+   ],
+   "false_alarms_at_z6p5": 12,
+   "recall": 0.541,
+   "strength_ratio": 1.262,
+   "real_objects": 11,
+   "real_snr_ratio": 1.223,
+   "real_above_6p5": 9,
+   "real_recovered_blind": 6,
+   "real_recovered_names": [
+    "tess-s005-c1-3:(145453) 2005 RR43",
+    "tess-s005-c1-3:(15874) 1996 TL66",
+    "tess-s005-c1-3:(523622) 2007 TG422",
+    "tess-s005-c1-3:(523751) 2014 UU224",
+    "tess-s005-c1-3:(534161) 2014 RQ63",
+    "tess-s005-c1-3:(612883) 2004 TF282"
+   ]
+  }
+ },
+ "paired_ci95": {
+  "world-seed0 minus cpm": [
+   -0.16,
+   -0.03
+  ],
+  "world-seed0 minus cpm+ring": [
+   -0.145,
+   0.0
+  ],
+  "released-world minus pca": [
+   0.245,
+   0.415
+  ],
+  "cpm minus pca": [
+   0.055,
+   0.175
+  ],
+  "fuse-neural minus released-world": [
+   -0.11,
+   0.0
+  ],
+  "fuse-neural minus world-seed0": [
+   0.17,
+   0.355
+  ],
+  "fuse-neural minus pca": [
+   0.195,
+   0.355
+  ],
+  "fuse-new-pca minus released-world": [
+   -0.29,
+   -0.135
+  ],
+  "fuse-new-pca minus world-seed0": [
+   0.04,
+   0.165
+  ],
+  "fuse-new-pca minus pca": [
+   0.045,
+   0.205
+  ],
+  "fuse-old-pca minus released-world": [
+   -0.115,
+   -0.025
+  ],
+  "fuse-old-pca minus world-seed0": [
+   0.165,
+   0.345
+  ],
+  "fuse-old-pca minus pca": [
+   0.2,
+   0.34
+  ],
+  "fuse-all minus released-world": [
+   -0.1,
+   0.01
+  ],
+  "fuse-all minus world-seed0": [
+   0.17,
+   0.365
+  ],
+  "fuse-all minus pca": [
+   0.215,
+   0.375
+  ]
+ }
+}

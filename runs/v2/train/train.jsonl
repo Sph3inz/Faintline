@@ -1,0 +1,21 @@
+{"elapsed": 19, "ready": "tess-s008-c1-4", "frames": 212, "gpu_gb": 1.9}
+{"elapsed": 26, "ready": "tess-s017-c1-4", "frames": 203, "gpu_gb": 3.7}
+{"elapsed": 43, "ready": "tess-s021-c1-4", "frames": 284, "gpu_gb": 6.2}
+{"elapsed": 49, "ready": "tess-s018-c1-4", "frames": 197, "gpu_gb": 8.0}
+{"elapsed": 57, "ready": "tess-s013-c1-4", "frames": 294, "gpu_gb": 10.6}
+{"elapsed": 64, "ready": "tess-s019-c1-4", "frames": 258, "gpu_gb": 12.8}
+{"elapsed": 65, "seed": 0, "parameters": 776274, "minutes": 16.0, "batch": 64}
+{"elapsed": 66, "seed": 0, "step": 1, "train_nll": 0.5694, "train_analytic": 0.5694, "held_gain": {"tess-s018-c1-4": 0.0, "tess-s013-c1-4": 0.0, "tess-s019-c1-4": 0.0}}
+{"elapsed": 128, "seed": 0, "step": 500, "train_nll": 0.5002, "train_analytic": 0.5918, "held_gain": {"tess-s018-c1-4": 0.1552, "tess-s013-c1-4": 0.0916, "tess-s019-c1-4": 0.0596}}
+{"elapsed": 190, "seed": 0, "step": 1000, "train_nll": 0.4766, "train_analytic": 0.5896, "held_gain": {"tess-s018-c1-4": 0.162, "tess-s013-c1-4": 0.0761, "tess-s019-c1-4": 0.0618}}
+{"elapsed": 252, "seed": 0, "step": 1500, "train_nll": 0.4734, "train_analytic": 0.5926, "held_gain": {"tess-s018-c1-4": 0.1686, "tess-s013-c1-4": 0.0669, "tess-s019-c1-4": 0.0646}}
+{"elapsed": 313, "seed": 0, "step": 2000, "train_nll": 0.4637, "train_analytic": 0.5879, "held_gain": {"tess-s018-c1-4": 0.1745, "tess-s013-c1-4": 0.0582, "tess-s019-c1-4": 0.0665}}
+{"elapsed": 384, "seed": 0, "step": 2500, "train_nll": 0.4611, "train_analytic": 0.5898, "held_gain": {"tess-s018-c1-4": 0.1772, "tess-s013-c1-4": 0.0399, "tess-s019-c1-4": 0.0674}}
+{"elapsed": 464, "seed": 0, "step": 3000, "train_nll": 0.461, "train_analytic": 0.5984, "held_gain": {"tess-s018-c1-4": 0.1792, "tess-s013-c1-4": 0.034, "tess-s019-c1-4": 0.0681}}
+{"elapsed": 538, "seed": 0, "step": 3500, "train_nll": 0.4581, "train_analytic": 0.5907, "held_gain": {"tess-s018-c1-4": 0.1811, "tess-s013-c1-4": 0.0426, "tess-s019-c1-4": 0.0703}}
+{"elapsed": 621, "seed": 0, "step": 4000, "train_nll": 0.4552, "train_analytic": 0.5945, "held_gain": {"tess-s018-c1-4": 0.184, "tess-s013-c1-4": 0.0405, "tess-s019-c1-4": 0.0723}}
+{"elapsed": 760, "seed": 0, "step": 4500, "train_nll": 0.4566, "train_analytic": 0.595, "held_gain": {"tess-s018-c1-4": 0.1866, "tess-s013-c1-4": 0.0547, "tess-s019-c1-4": 0.0746}}
+{"elapsed": 839, "seed": 0, "step": 5000, "train_nll": 0.448, "train_analytic": 0.5895, "held_gain": {"tess-s018-c1-4": 0.1879, "tess-s013-c1-4": 0.0611, "tess-s019-c1-4": 0.0758}}
+{"elapsed": 911, "seed": 0, "step": 5500, "train_nll": 0.4509, "train_analytic": 0.5952, "held_gain": {"tess-s018-c1-4": 0.1886, "tess-s013-c1-4": 0.0599, "tess-s019-c1-4": 0.0763}}
+{"elapsed": 988, "seed": 0, "step": 6000, "train_nll": 0.4503, "train_analytic": 0.5931, "held_gain": {"tess-s018-c1-4": 0.189, "tess-s013-c1-4": 0.0604, "tess-s019-c1-4": 0.0766}}
+{"elapsed": 1025, "seed": 0, "done": 6259}

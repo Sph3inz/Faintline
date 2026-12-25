@@ -54,7 +54,9 @@ The training loss is the detection strength of simulated objects after the whole
 
 ## Results
 
-Blind search on the field left out, 600 simulated objects each. The number is the TESS magnitude where half the objects are found at 6.5σ; larger is fainter, so better.
+On three fields neither file was trained on (Sectors 6, 12 and 20; 3,000 simulated objects), `world_tess-s013-c1-4` finds half the objects at TESS magnitude 21.16 against 20.91 for PCA: **+0.26 magnitudes (0.23 to 0.29)** at equal false alarms, and 10 real catalogued objects against 8. The full comparison with five other methods is in [docs/BENCHMARKS.md](https://github.com/Sph3inz/Faintline/blob/main/docs/BENCHMARKS.md).
+
+On the two development fields, blind search on the field left out, 600 simulated objects each. The number is the TESS magnitude where half the objects are found at 6.5σ; larger is fainter, so better.
 
 | Field | PCA | This model | Gain (95% interval) | False alarms, PCA / model |
 |---|---|---|---|---|

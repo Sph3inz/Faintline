@@ -1,0 +1,23 @@
+{"elapsed": 19, "slug": "tess-s008-c1-4", "arm": "pca", "positives": 5776, "negatives": 3363}
+{"elapsed": 43, "slug": "tess-s008-c1-4", "arm": "world", "positives": 5645, "negatives": 3809}
+{"elapsed": 60, "slug": "tess-s017-c1-4", "arm": "pca", "positives": 5604, "negatives": 4613}
+{"elapsed": 84, "slug": "tess-s017-c1-4", "arm": "world", "positives": 5714, "negatives": 4974}
+{"elapsed": 123, "slug": "tess-s021-c1-4", "arm": "pca", "positives": 5907, "negatives": 5285}
+{"elapsed": 160, "slug": "tess-s021-c1-4", "arm": "world", "positives": 5701, "negatives": 6021}
+{"elapsed": 161, "arm": "pca", "training_positives": 11380, "training_negatives": 7976, "held_ccd": "tess-s021-c1-4"}
+{"elapsed": 161, "arm": "pca", "step": 0, "loss": 0.4258, "auc": 0.8942, "auc_z": 0.8942}
+{"elapsed": 167, "arm": "pca", "step": 500, "loss": 0.1223, "auc": 0.9846, "auc_z": 0.8942}
+{"elapsed": 173, "arm": "pca", "step": 1000, "loss": 0.0648, "auc": 0.9858, "auc_z": 0.8942}
+{"elapsed": 179, "arm": "pca", "step": 1500, "loss": 0.0289, "auc": 0.9862, "auc_z": 0.8942}
+{"elapsed": 189, "arm": "pca", "step": 2000, "loss": 0.0271, "auc": 0.9839, "auc_z": 0.8942}
+{"elapsed": 194, "arm": "pca", "step": 2500, "loss": 0.0091, "auc": 0.9813, "auc_z": 0.8942}
+{"elapsed": 199, "arm": "pca", "step": 2999, "loss": 0.0034, "auc": 0.9802, "auc_z": 0.8942}
+{"elapsed": 199, "arm": "world", "training_positives": 11359, "training_negatives": 8783, "held_ccd": "tess-s021-c1-4"}
+{"elapsed": 199, "arm": "world", "step": 0, "loss": 0.4122, "auc": 0.9205, "auc_z": 0.9205}
+{"elapsed": 204, "arm": "world", "step": 500, "loss": 0.142, "auc": 0.9894, "auc_z": 0.9205}
+{"elapsed": 209, "arm": "world", "step": 1000, "loss": 0.108, "auc": 0.9891, "auc_z": 0.9205}
+{"elapsed": 214, "arm": "world", "step": 1500, "loss": 0.0513, "auc": 0.9882, "auc_z": 0.9205}
+{"elapsed": 219, "arm": "world", "step": 2000, "loss": 0.0367, "auc": 0.987, "auc_z": 0.9205}
+{"elapsed": 224, "arm": "world", "step": 2500, "loss": 0.0105, "auc": 0.9858, "auc_z": 0.9205}
+{"elapsed": 229, "arm": "world", "step": 2999, "loss": 0.0049, "auc": 0.9847, "auc_z": 0.9205}
+{"elapsed": 229, "done": true}

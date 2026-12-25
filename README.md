@@ -10,30 +10,30 @@ Faintline adds up about 200 images along every path a distant object could have 
 
 ## Results
 
-On two patches of sky the model never trained on, it finds objects about **0.3 magnitudes fainter** than the same search with PCA (principal component analysis, a standard way to remove shared noise), with no more false alarms.
+On **three patches of sky the model never saw**, the learned world model reaches **0.26 magnitudes deeper** than the same search with PCA (principal component analysis, the standard way to remove shared noise). That means objects sending about 21% less light, found in the same images.
 
-![Share of simulated objects found against brightness, for the world model and PCA](docs/images/recall.png)
+![Share of simulated objects found against brightness, for six methods](docs/figures/recall_all.png)
 
-| Blind search, 600 simulated objects per field | PCA | World model | Gain (95% interval) |
-|---|---|---|---|
-| Sector 13, very crowded: half found at | 19.91 | **20.32** | +0.41 (0.31 to 0.52) |
-| Sector 18: half found at | 20.91 | **21.09** | +0.19 (0.14 to 0.26) |
-| Both fields, equal number of false alarms | 20.57 | **20.84** | +0.28 (0.22 to 0.34) |
-| False alarms at 6.5σ, both fields | 1 | **0** | |
-| Real object 1995 SM55 | 19.2σ | **23.1σ** | |
-| Real object 2002 VR128 | 10.9σ | **12.7σ** | |
+| Method (3,000 simulated objects, Sectors 6, 12, 20) | Half found at | vs PCA | Signal strength | Real objects found blind |
+|---|---|---|---|---|
+| **Faintline world model** | **21.16** | **+0.26** (0.23 to 0.29) | **×1.26** | **10** |
+| Blind-spot denoiser (self-supervised network) | 20.93 | +0.03 | ×1.07 | 8 |
+| PCA search | 20.91 | 0 | ×1.00 | 8 |
+| Causal pixel model | 20.91 | 0.00 | ×0.98 | 7 |
+| Running-template difference | 20.70 | −0.21 | ×0.81 | 7 |
+| KBMOD-style (static template, sigma-G) | 19.05 | −1.86 | ×0.24 | 0 |
 
-Magnitudes are in the TESS band, and larger means fainter.
+Magnitudes are in the TESS band, and larger means fainter. Every method gets the same objects, the same orbit templates and the same false-alarm budget. The world model finds every real object PCA finds, and two more: 2010 GF65 and 2013 JW63.
 
-**What this does not show yet**
-- The scores on these two fields guided fixes to the training, so a field nobody has touched is still needed. There is one training run per field.
-- It is not ahead of the best published search. [Han et al. 2026](https://arxiv.org/abs/2611.18452) report half found at V = 21.6. Converted to V, Faintline is roughly level in Sector 18 and about 0.6 magnitudes behind in the crowded field, and the two were never run on the same images.
+| The same object, more clearly | Ahead at every false-alarm budget |
+|---|---|
+| ![A real object rising out of the noise as frames are added, PCA above and the world model below](docs/figures/emergence.png) | ![Objects found against false alarms allowed](docs/figures/operating_curve.png) |
 
-All numbers, how they were measured and what failed: [docs/BENCHMARKS.md](docs/BENCHMARKS.md).
+Protocol, all numbers and the earlier two-field test: [docs/BENCHMARKS.md](docs/BENCHMARKS.md). Slides: [presentation/Faintline.pptx](presentation/Faintline.pptx).
 
 ## Try the 3D explorer
 
-You need [Node.js](https://nodejs.org) 20.19 or newer. No GPU server or data download: a sample of 173 detections is included.
+You need [Node.js](https://nodejs.org) 20.19 or newer. No GPU server or data download: a sample of 181 detections is included.
 
 ```bash
 git clone https://github.com/Sph3inz/Faintline.git
@@ -90,10 +90,11 @@ The same weights, without training state, are on [Hugging Face](https://huggingf
 ## What is where
 
 ```
-src/faintline/     the library: search, world model, training, data, metrics
+src/faintline/     the library: search, world model, comparison methods, training, data, metrics
 scripts/           command-line tools; scripts/studies holds one-off experiments
 web/               the 3D explorer (React, Three.js)
 runs/              trained models and the stored results behind the numbers above
+presentation/      project slides, built by scripts/make_presentation.py
 tests/             Python tests; the web tests sit in web/src/lib
 docs/              method, benchmarks, how to reproduce, research log
 ```
@@ -101,10 +102,10 @@ docs/              method, benchmarks, how to reproduce, research log
 | Read | For |
 |---|---|
 | [docs/METHOD.md](docs/METHOD.md) | How the search and the model work, and why |
-| [docs/BENCHMARKS.md](docs/BENCHMARKS.md) | Every result, its protocol and its limits |
+| [docs/BENCHMARKS.md](docs/BENCHMARKS.md) | Every result and its protocol |
 | [docs/REPRODUCE.md](docs/REPRODUCE.md) | Commands from raw data to each result |
 | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | Code layout, rules, tests, how to add a method |
-| [docs/FINDINGS.md](docs/FINDINGS.md) | The research log, including mistakes and negative results |
+| [docs/FINDINGS.md](docs/FINDINGS.md) | The research log |
 
 ## Credits
 

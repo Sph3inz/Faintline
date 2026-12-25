@@ -17,7 +17,6 @@ export function AskCard({
   const tested = data?.fields.reduce((a, f) => a + f.tested.length, 0) ?? 0,
     real = data?.found.filter((f) => f.kind === "real").length ?? 0;
   const simulated = data ? data.found.length - real : 0;
-  const found = data?.fields.reduce((a, f) => a + f.tested.filter((t) => t[1]).length, 0) ?? 0;
   return (
     <section className={`ask glass panel ${hidden ? "hidden" : ""}`} aria-label="Search the detections" inert={hidden}>
       <form onSubmit={(e) => (e.preventDefault(), onAsk(q || EXAMPLES[0]!))}>
@@ -45,9 +44,9 @@ export function AskCard({
       </div>
       {data && (
         <p className="muted small count">
-          {data.sampleOf
-            ? `Showing a sample: ${count(simulated)} of the ${count(found)} simulated objects the model found correctly (${count(tested)} tested), and ${real} real ones.`
-            : `Showing only what the model found correctly: ${count(simulated)} of ${count(tested)} simulated objects tested, and ${real} real ones.`}
+          {data.report
+            ? `Sky the system never trained on. ${count(real)} real objects and a random sample of ${count(simulated)} simulated ones are shown, found or missed.`
+            : `${count(simulated)} simulated objects and ${count(real)} real ones, from ${count(tested)} tested.`}
         </p>
       )}
     </section>

@@ -69,3 +69,21 @@ A latent-prediction loss in the style of JEPA is implemented (`--jepa`) but the 
 ## The earlier model
 
 Stage 1, a temporal H-Net, came first and is kept in [`src/faintline/stage1`](../src/faintline/stage1) as a benchmark row. It adds nothing once PCA is in place. See [BENCHMARKS.md](BENCHMARKS.md).
+
+## Comparison methods (2026-12-25)
+
+Code in `src/faintline/counterfactual/` and `scripts/evaluate_counterfactual.py`. Results: [BENCHMARKS.md](BENCHMARKS.md). All of them feed the same shift-and-stack search.
+
+**Causal pixel model.** What would a pixel have shown with no object in it? The telescope's state in each frame is read
+from star pixels in the other half of a 32 px checkerboard, each pixel's response to that state is a ridge regression
+fitted on other times, and a clipped running mean removes drift that belongs to one pixel. No training.
+
+**Blind-spot denoiser.** A U-Net built from half-plane convolutions (Laine et al. 2019) reads seven frames around a pixel
+and the star field, never the 7 x 7 core, and predicts what is left in the pixel and how noisy it is. It is trained by
+the Gaussian likelihood of raw pixels, without labels.
+
+**Refiner, trained through the search.** The same network placed on the maps of the released world model, starting
+exactly equal to it, and trained with simulated objects stacked through the search.
+
+**Running-template difference and KBMOD-style.** Classical difference imaging: a moving average per pixel, or a static
+median template with sigma-G clipping of the stacked values.

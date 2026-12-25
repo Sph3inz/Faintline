@@ -56,11 +56,13 @@ export function read(question: string, all: Found[]): Reading {
   else if (/\b(simulated|injected|fake|synthetic)\b/.test(q))
     add("kind", "simulated objects", (f) => f.kind === "simulated");
 
-  if (/\bboth\b/.test(q)) add("pca", "found by both methods", (f) => f.pca);
+  if (/\b(we missed|both missed|neither|missed by (the )?(neural|network|world model|model|our search))\b/.test(q))
+    add("missed", "missed by our search", (f) => f.found === false);
+  else if (/\bboth\b/.test(q)) add("pca", "found by both methods", (f) => f.pca && f.found !== false);
   else if (
     /\b(miss(ed|es)?|only (the |our )?(world )?model|not (found )?by pca|without pca|couldn't|could not)\b/.test(q)
   )
-    add("pca", "missed by PCA", (f) => !f.pca);
+    add("pca", "missed by PCA", (f) => !f.pca && f.found !== false);
 
   if ((m = num(`between ${N} and ${N} ?au`))) {
     const [a, b] = [Number(m[1]), Number(m[2])].sort((x, y) => x - y) as [number, number];

@@ -111,3 +111,16 @@ needed. One seed. The known objects are few.
 
 RING R6 world model: beats the R3 baseline by 0.275 mag at matched false alarms on two CCDs left out of training (rows 34-37).
 Not locked: those CCDs guided the fixes, so R4 still needs one frozen run on a never-used CCD.
+
+## Counterfactual models (2026-12-25)
+
+| # | Question | What happened |
+|---|---|---|
+| 41 | Does predicting each pixel from witness pixels alone beat PCA? | Not as first written: per-object strength 0.50 of PCA on validation `19/1/4`. A shared-state regression cannot follow drift that belongs to one pixel. |
+| 42 | What fixed it? | A clipped running mean after the regression and 128 px tiles: 1.03. Also tried on the same field (strength): 256 px tiles 0.88, running mean before 0.75-0.85, 48 states 0.84, narrow window 0.81, interleaved folds 0.97, PCA with 2 or 4 modes 0.81-0.83. |
+| 43 | Does the blind-spot network add to the analytic model? | A little in strength, nothing reliable in depth. On development fields `13/1/4` and `5/1/3` at equal false alarms: analytic +0.10 mag over PCA, with network +0.005 (20 mirrored detections at 6.5 sigma against 0 for PCA). |
+| 44 | Why is it behind the released world model (+0.33 on the same two)? | The released model was trained on the stacked signal with objects added to raw images; the new one only on single-pixel likelihood. |
+| 45 | Does adding the maps of several models help? | No sum beat the released model alone on the development fields (+0.275 to +0.285 against +0.33). |
+| 46 | Does a CNN track verifier help? | No. AUC 0.985 against 0.92 for z on a training field, but 0.115 mag shallower on the first unseen field: a few mirrored tracks get very high scores, which raises the threshold. |
+| 47 | Does a refiner on the released model help? | Trained through the search for 400 steps (about 5 minutes) on three CCDs. See the sealed-field table in BENCHMARKS.md. |
+| 48 | Is the released world model ahead on three never-seen fields? | Yes. +0.26 mag over PCA (0.225 to 0.295) on Sectors 6, 12 and 20, 10 against 8 real objects. KBMOD-style is 1.86 mag shallower than PCA. |

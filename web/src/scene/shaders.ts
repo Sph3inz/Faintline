@@ -5,7 +5,7 @@ void main() { vOn = on; vHue = hue; vec4 p = modelViewMatrix * vec4(position, 1.
   gl_PointSize = px * clamp(size * (1.0 + 0.12 * beat * on) * mix(1.0, 1.7, few * on) * 190.0 / -p.z, mix(2.6, 7.0, few * on), 24.0) * mix(0.5, 1.0, on); }`;
 export const pointsFragment = `
 varying float vOn, vHue; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; if (d > 1.0) discard;
-  vec3 c = vHue < 0.5 ? vec3(1.0, 0.80, 0.06) : vHue < 1.5 ? vec3(0.16, 0.42, 1.0) : vec3(0.55, 1.0, 0.62);
+  vec3 c = vHue < 0.5 ? vec3(1.0, 0.80, 0.06) : vHue < 1.5 ? vec3(0.16, 0.42, 1.0) : vHue < 2.5 ? vec3(0.55, 1.0, 0.62) : vec3(0.48, 0.5, 0.6);
   float core = smoothstep(0.42, 0.2, d), halo = pow(1.0 - d, 2.4); vec3 k = c * (1.0 + 0.15 * core);
   gl_FragColor = vec4(k, (core * 0.75 + halo * 0.35) * mix(0.07, vHue < 0.5 ? 0.95 : vHue < 1.5 ? 0.42 : 1.0, vOn)); }`;
 export const landVertex = `

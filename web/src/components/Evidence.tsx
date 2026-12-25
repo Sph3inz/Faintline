@@ -24,17 +24,22 @@ export function Evidence({
   const perDay = Math.hypot(f.vx, f.vy) * 12,
     gain = 2.5 * Math.log10(f.z / Math.max(f.zp, 0.1)),
     top = Math.max(f.z, f.zp, 8);
-  const verdict = !f.pca
-    ? f.zp >= 6
-      ? "Our model finds it. PCA just misses it."
-      : "Our model finds it. PCA does not."
-    : f.z > f.zp * 1.03
-      ? "Both find it. Our model sees it more clearly."
-      : f.z >= f.zp * 0.97
-        ? "Both find it about equally well."
-        : "Both find it. PCA sees it more clearly here.";
+  const verdict =
+    f.found === false
+      ? f.pca
+        ? "PCA finds it. Our search misses it."
+        : "Neither search finds it."
+      : !f.pca
+        ? f.zp >= 6
+          ? "Our search finds it. PCA just misses it."
+          : "Our search finds it. PCA does not."
+        : f.z > f.zp * 1.03
+          ? "Both find it. Our model sees it more clearly."
+          : f.z >= f.zp * 0.97
+            ? "Both find it about equally well."
+            : "Both find it. PCA sees it more clearly here.";
   const arms = [
-    ["World model", proof?.model, "only"],
+    ["Neural world model", proof?.model, "only"],
     ["PCA", proof?.pca, "both"],
   ] as const;
   return (
@@ -66,7 +71,10 @@ export function Evidence({
             </div>
           );
         })}
-        <p className="muted small">The white line is 6.5σ, where we count a find.</p>
+        <p className="muted small">
+          Summed signal at the object. The white line is 6.5σ. Both searches are allowed the same number of false
+          alarms, so the level at which each counts a find can sit a little below that line.
+        </p>
       </div>
       <h3>Where it moved</h3>
       <SkyCrop f={f} />

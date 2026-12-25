@@ -12,5 +12,9 @@ export const ColourKey = () => (
       <i className="dot real" />
       Real, catalogued object
     </li>
+    <li>
+      <i className="dot missed" />
+      Our search missed it
+    </li>
   </ul>
 );

@@ -19,3 +19,6 @@ __pycache__/
 .venv/
 node_modules/
 *.tsbuildinfo
+
+# explorer cutouts, rebuilt by scripts/evaluate_counterfactual.py --demo
+runs/v2/demo/

@@ -77,13 +77,45 @@ This trains on the other four CCDs. Every 250 steps it prints the gain on strips
 
 ## Data for the explorer
 
+The explorer shows the three never-seen fields of the benchmark. `evaluate_counterfactual.py --demo` writes the cutouts and `pack_v2.py` turns them into what the page loads.
+
 ```bash
-python scripts/gather_demo.py tess-s018-c1-4 runs/world/world_k1_tess-s018-c1-4.pt --runs 4 --objects 700
-# copy rows_*.json, slices_*.bin and sky_*.jpg from work/demo to web/public/data
-python scripts/pack_demo.py                # full set, about 250 MB, ignored by git
-python scripts/pack_demo.py --sample 160   # the small set in the repository
+python scripts/evaluate_counterfactual.py tess-s006-c1-4 tess-s012-c1-4 tess-s020-c1-4 --objects 1000 --demo 60 \
+    --only pca released-world --released tess-s013-c1-4=runs/world/world_k1_tess-s013-c1-4.pt
+cp -r $TESS_WORK_ROOT/demo runs/v2/
+python scripts/pack_v2.py runs/v2              # full set in web/public/data, ignored by git
+python scripts/pack_v2.py runs/v2 --sample 47  # the small set in the repository
 ```
 
 ## How closely do reruns agree?
 
 After the code was reorganised, the blind search of Sector 18 was repeated with both methods: every score of all 600 objects was identical to the stored run. A repeat of the first 250 training steps gave +0.155 mag on the left-out field against +0.157 before; training on a GPU is not exactly repeatable.
+
+## Second-generation models
+
+Cubes come from `scripts/build_cubes.py`, one per CCD. Set `TESS_DATA_ROOT` and `TESS_WORK_ROOT`.
+
+```bash
+T="tess-s008-c1-4 tess-s017-c1-4 tess-s021-c1-4"
+python scripts/train_counterfactual.py --minutes 16 --seeds 0 --train $T
+python scripts/finetune_search.py --init $TESS_WORK_ROOT/counterfactual_seed0.pt \
+    --base runs/world/world_k1_tess-s013-c1-4.pt --validation tess-s013-c1-4 --name refiner --lr 3e-4
+python scripts/evaluate_counterfactual.py tess-s006-c1-4 tess-s012-c1-4 tess-s020-c1-4 \
+    --checkpoints $TESS_WORK_ROOT/counterfactual_seed0.pt $TESS_WORK_ROOT/refiner.pt \
+    --released tess-s013-c1-4=runs/world/world_k1_tess-s013-c1-4.pt --objects 1000 --demo 60 \
+    --headline world-refined --no-ablate
+python scripts/report_counterfactual.py $TESS_WORK_ROOT tess-s006-c1-4 tess-s012-c1-4 tess-s020-c1-4 \
+    --out $TESS_WORK_ROOT/report_sealed.json
+python scripts/evaluate_counterfactual.py tess-s006-c1-4 tess-s012-c1-4 tess-s020-c1-4 --only kbmod-style \
+    --objects 1000                                  # the KBMOD-style benchmark on its own
+python scripts/pack_v2.py $TESS_WORK_ROOT           # explorer data
+```
+
+The stored results are in `runs/v2`. From them, on a laptop and without any TESS data:
+
+```bash
+python scripts/report_counterfactual.py runs/v2 tess-s006-c1-4 tess-s012-c1-4 tess-s020-c1-4 --out runs/v2/report_sealed.json
+pip install -e ".[report]"
+python scripts/make_report_figures.py runs/v2 --out docs/figures
+python scripts/make_presentation.py
+```

@@ -1,0 +1,16 @@
+{"elapsed": 33, "ready": "tess-s018-c1-4", "gpu_gb": 1.7}
+{"elapsed": 89, "ready": "tess-s019-c1-4", "gpu_gb": 3.8}
+{"elapsed": 113, "ready": "tess-s008-c1-4", "gpu_gb": 5.6}
+{"elapsed": 28, "ready": "tess-s013-c1-4", "gpu_gb": 0.2}
+{"elapsed": 45, "ready": "tess-s008-c1-4", "gpu_gb": 0.3}
+{"elapsed": 60, "ready": "tess-s008-c1-4", "gpu_gb": 0.4}
+{"elapsed": 76, "ready": "tess-s017-c1-4", "gpu_gb": 0.6}
+{"elapsed": 91, "ready": "tess-s017-c1-4", "gpu_gb": 0.7}
+{"elapsed": 115, "ready": "tess-s021-c1-4", "gpu_gb": 0.9}
+{"elapsed": 136, "ready": "tess-s021-c1-4", "gpu_gb": 1.0}
+{"elapsed": 152, "step": 0, "objects": 187, "found": 0.2353, "soft": 0.2965}
+{"elapsed": 178, "step": 10, "miss": 0.2921, "nll": 0.0, "found": 0.2406, "soft": 0.2966, "strength_vs_start": 1.0}
+{"elapsed": 244, "step": 100, "miss": 0.2875, "nll": 0.0045, "found": 0.2353, "soft": 0.2953, "strength_vs_start": 1.0008}
+{"elapsed": 316, "step": 200, "miss": 0.3085, "nll": 0.0284, "found": 0.2353, "soft": 0.2931, "strength_vs_start": 0.9983}
+{"elapsed": 388, "step": 300, "miss": 0.2889, "nll": 0.1256, "found": 0.2246, "soft": 0.2965, "strength_vs_start": 1.0016}
+{"elapsed": 461, "step": 400, "miss": 0.2529, "nll": 0.0496, "found": 0.2513, "soft": 0.2988, "strength_vs_start": 1.0129}

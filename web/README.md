@@ -8,15 +8,14 @@ npm run dev      # http://127.0.0.1:5183
 npm run build    # static site in dist/
 ```
 
-It shows the full set of 3,573 detections if `public/data` exists, else the sample of 173 in `public/sample`, and says which.
+It shows the full set of 220 objects if `public/data` exists, else the sample of 181 in `public/sample`, and says which. The objects come from three fields the model never trained on (Sectors 6, 12 and 20).
 
 ## What is real and what is drawn
 
-- **Real:** the TESS images, every signal landscape and number, the positions of the fields and planets, and 13 catalogued objects.
+- **Real:** the TESS images, every signal landscape and number, the positions of the fields and planets, and 40 catalogued objects.
 - **Simulated:** the test objects. They were added to the raw images, then found by the full blind search.
 - **Illustration:** the background stars and the dust in the Kuiper belt.
-- Only correct detections are shown. Misses are counted in "How good is this?", which uses all 5,600 objects tested.
-- The 10 real objects in Sector 19 lie in images the model trained on. The page says so for each one.
+- Objects the search missed are shown too, marked in grey. "How good is this?" gives the benchmark over all 3,000 simulated objects.
 - Search is a fixed set of rules ([`src/lib/search.ts`](src/lib/search.ts)), not a language model.
 
 ## Controls

@@ -15,6 +15,8 @@ export interface Found {
   z: number;
   zp: number;
   pca: boolean;
+  /** false when the neural search misses it; older data only holds what it found */
+  found?: boolean;
   quarters: number[];
   vx: number;
   vy: number;
@@ -38,9 +40,24 @@ export interface Field {
   corners: [number, number][];
   tested: [number, number, number][];
 }
+export interface Arm {
+  label: string;
+  V50: number | null;
+  gain: number | null;
+  ci: [number, number] | null;
+  real: number;
+}
+export interface Report {
+  fields: number;
+  objects: number;
+  catalogued: number;
+  arms: Arm[];
+}
 export interface Data {
   fields: Field[];
   found: Found[];
+  /** Sealed-field benchmark, written by scripts/pack_v2.py. */
+  report?: Report;
   /** Set when this is the small sample that ships with the repository: how many detections the full set has. */
   sampleOf?: number;
 }

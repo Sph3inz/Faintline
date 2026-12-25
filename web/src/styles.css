@@ -227,6 +227,9 @@ button {
 .dot.both {
   background: #5b9dff;
 }
+.dot.missed {
+  background: #7b8196;
+}
 .dot.real {
   background: var(--real);
   box-shadow: 0 0 8px var(--real);
@@ -810,4 +813,9 @@ figcaption b {
     animation: none !important;
     transition: none !important;
   }
+}
+
+.bench table td,
+.bench table thead th:not(:first-child) {
+  padding-left: 10px;
 }
