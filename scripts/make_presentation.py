@@ -531,7 +531,17 @@ def build(report: dict, runs: list[dict]) -> Deck:
 
     s = d.slide("Watching an object rise out of the noise", "Results")
     d.picture(s, FIG / "emergence.png", 0.5, 1.5, 12.3, 5.2)
-    d.text(s, 0.6, 6.75, 11.6, 0.4, "A real catalogued object, stacked along its known path (JPL Horizons).", 15, SOFT, align="c")
+    d.text(
+        s,
+        0.6,
+        6.75,
+        11.6,
+        0.4,
+        "A real catalogued object, stacked along its known path (JPL Horizons).",
+        15,
+        SOFT,
+        align="c",
+    )
 
     s = d.slide("An explorer that shows the evidence", "Results")
     d.picture(s, IMG / "evidence.jpg", 0.5, 1.5, 8.6, 5.0)
